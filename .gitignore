@@ -1,0 +1,25 @@
+# ── Secrets — NEVER commit these ──────────────────────────────────────────────
+.env
+*.env
+!.env.example          # the template is safe to commit; the filled-in file is not
+
+# ── Go ────────────────────────────────────────────────────────────────────────
+bin/
+*.exe
+*.test
+*.out
+vendor/
+
+# ── OS / Editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ── Docker ────────────────────────────────────────────────────────────────────
+docker-compose.override.yml
+
+# ── Node (dashboard/web — Phase 5) ────────────────────────────────────────────
+node_modules/
+dist/
+build/
